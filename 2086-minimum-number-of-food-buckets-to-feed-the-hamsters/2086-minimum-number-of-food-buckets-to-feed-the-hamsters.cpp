@@ -12,7 +12,8 @@ public:
                 } else if (idx - 1 >= 0 && hamsters[idx - 1] == '.') {
                     hamsters[idx - 1] == '#';
                     minBuckets += 1;
-                }else return -1;
+                } else
+                    return -1;
             }
             idx += 1;
         }
