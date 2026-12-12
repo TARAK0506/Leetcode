@@ -179,6 +179,7 @@ A collection of LeetCode solutions to help you prepare for coding interviews, st
 | [3479-fruits-into-baskets-iii](https://github.com/TARAK0506/LEETCODE/tree/master/3479-fruits-into-baskets-iii) |
 | [3483-unique-3-digit-even-numbers](https://github.com/TARAK0506/LEETCODE/tree/master/3483-unique-3-digit-even-numbers) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/TARAK0506/LEETCODE/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/TARAK0506/LEETCODE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3875-construct-uniform-parity-array-i](https://github.com/TARAK0506/LEETCODE/tree/master/3875-construct-uniform-parity-array-i) |
 | [3904-smallest-stable-index-ii](https://github.com/TARAK0506/LEETCODE/tree/master/3904-smallest-stable-index-ii) |
 | [3919-minimum-cost-to-move-between-indices](https://github.com/TARAK0506/LEETCODE/tree/master/3919-minimum-cost-to-move-between-indices) |
@@ -335,6 +336,7 @@ A collection of LeetCode solutions to help you prepare for coding interviews, st
 | [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/TARAK0506/LEETCODE/tree/master/2507-smallest-value-after-replacing-with-sum-of-prime-factors) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/TARAK0506/LEETCODE/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 | [3179-find-the-n-th-value-after-k-seconds](https://github.com/TARAK0506/LEETCODE/tree/master/3179-find-the-n-th-value-after-k-seconds) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/TARAK0506/LEETCODE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/TARAK0506/LEETCODE/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/TARAK0506/LEETCODE/tree/master/3875-construct-uniform-parity-array-i) |
 | [3881-direction-assignments-with-exactly-k-visible-people](https://github.com/TARAK0506/LEETCODE/tree/master/3881-direction-assignments-with-exactly-k-visible-people) |
@@ -344,6 +346,7 @@ A collection of LeetCode solutions to help you prepare for coding interviews, st
 | [2708-maximum-strength-of-a-group](https://github.com/TARAK0506/LEETCODE/tree/master/2708-maximum-strength-of-a-group) |
 | [3319-k-th-largest-perfect-subtree-size-in-binary-tree](https://github.com/TARAK0506/LEETCODE/tree/master/3319-k-th-largest-perfect-subtree-size-in-binary-tree) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/TARAK0506/LEETCODE/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/TARAK0506/LEETCODE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -418,6 +421,7 @@ A collection of LeetCode solutions to help you prepare for coding interviews, st
 | [0134-gas-station](https://github.com/TARAK0506/LEETCODE/tree/master/0134-gas-station) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/TARAK0506/LEETCODE/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2708-maximum-strength-of-a-group](https://github.com/TARAK0506/LEETCODE/tree/master/2708-maximum-strength-of-a-group) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/TARAK0506/LEETCODE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3919-minimum-cost-to-move-between-indices](https://github.com/TARAK0506/LEETCODE/tree/master/3919-minimum-cost-to-move-between-indices) |
 | [4008-minimum-initial-strength-to-defeat-all-monsters](https://github.com/TARAK0506/LEETCODE/tree/master/4008-minimum-initial-strength-to-defeat-all-monsters) |
 ## Number Theory
