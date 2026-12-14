@@ -164,6 +164,7 @@ A collection of LeetCode solutions to help you prepare for coding interviews, st
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/TARAK0506/LEETCODE/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1685-sum-of-absolute-differences-in-a-sorted-array](https://github.com/TARAK0506/LEETCODE/tree/master/1685-sum-of-absolute-differences-in-a-sorted-array) |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/TARAK0506/LEETCODE/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
+| [1834-single-threaded-cpu](https://github.com/TARAK0506/LEETCODE/tree/master/1834-single-threaded-cpu) |
 | [1882-process-tasks-using-servers](https://github.com/TARAK0506/LEETCODE/tree/master/1882-process-tasks-using-servers) |
 | [2420-find-all-good-indices](https://github.com/TARAK0506/LEETCODE/tree/master/2420-find-all-good-indices) |
 | [2438-range-product-queries-of-powers](https://github.com/TARAK0506/LEETCODE/tree/master/2438-range-product-queries-of-powers) |
@@ -249,6 +250,7 @@ A collection of LeetCode solutions to help you prepare for coding interviews, st
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/TARAK0506/LEETCODE/tree/master/0023-merge-k-sorted-lists) |
+| [1834-single-threaded-cpu](https://github.com/TARAK0506/LEETCODE/tree/master/1834-single-threaded-cpu) |
 | [1882-process-tasks-using-servers](https://github.com/TARAK0506/LEETCODE/tree/master/1882-process-tasks-using-servers) |
 | [2940-find-building-where-alice-and-bob-can-meet](https://github.com/TARAK0506/LEETCODE/tree/master/2940-find-building-where-alice-and-bob-can-meet) |
 ## Monotonic Stack
@@ -343,6 +345,7 @@ A collection of LeetCode solutions to help you prepare for coding interviews, st
 ## Sorting
 |  |
 | ------- |
+| [1834-single-threaded-cpu](https://github.com/TARAK0506/LEETCODE/tree/master/1834-single-threaded-cpu) |
 | [2708-maximum-strength-of-a-group](https://github.com/TARAK0506/LEETCODE/tree/master/2708-maximum-strength-of-a-group) |
 | [3319-k-th-largest-perfect-subtree-size-in-binary-tree](https://github.com/TARAK0506/LEETCODE/tree/master/3319-k-th-largest-perfect-subtree-size-in-binary-tree) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/TARAK0506/LEETCODE/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
