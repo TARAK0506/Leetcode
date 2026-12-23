@@ -155,6 +155,7 @@ A collection of LeetCode solutions to help you prepare for coding interviews, st
 | [0134-gas-station](https://github.com/TARAK0506/LEETCODE/tree/master/0134-gas-station) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/TARAK0506/LEETCODE/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0496-next-greater-element-i](https://github.com/TARAK0506/LEETCODE/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/TARAK0506/LEETCODE/tree/master/0503-next-greater-element-ii) |
 | [0690-employee-importance](https://github.com/TARAK0506/LEETCODE/tree/master/0690-employee-importance) |
 | [0706-design-hashmap](https://github.com/TARAK0506/LEETCODE/tree/master/0706-design-hashmap) |
 | [0724-find-pivot-index](https://github.com/TARAK0506/LEETCODE/tree/master/0724-find-pivot-index) |
@@ -240,6 +241,7 @@ A collection of LeetCode solutions to help you prepare for coding interviews, st
 | [0032-longest-valid-parentheses](https://github.com/TARAK0506/LEETCODE/tree/master/0032-longest-valid-parentheses) |
 | [0094-binary-tree-inorder-traversal](https://github.com/TARAK0506/LEETCODE/tree/master/0094-binary-tree-inorder-traversal) |
 | [0496-next-greater-element-i](https://github.com/TARAK0506/LEETCODE/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/TARAK0506/LEETCODE/tree/master/0503-next-greater-element-ii) |
 | [0856-score-of-parentheses](https://github.com/TARAK0506/LEETCODE/tree/master/0856-score-of-parentheses) |
 | [0897-increasing-order-search-tree](https://github.com/TARAK0506/LEETCODE/tree/master/0897-increasing-order-search-tree) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/TARAK0506/LEETCODE/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
@@ -261,6 +263,7 @@ A collection of LeetCode solutions to help you prepare for coding interviews, st
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/TARAK0506/LEETCODE/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/TARAK0506/LEETCODE/tree/master/0503-next-greater-element-ii) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/TARAK0506/LEETCODE/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/TARAK0506/LEETCODE/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [2940-find-building-where-alice-and-bob-can-meet](https://github.com/TARAK0506/LEETCODE/tree/master/2940-find-building-where-alice-and-bob-can-meet) |
