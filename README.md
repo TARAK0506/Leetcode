@@ -101,6 +101,7 @@ A collection of LeetCode solutions to help you prepare for coding interviews, st
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/TARAK0506/LEETCODE/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/TARAK0506/LEETCODE/tree/master/1373-maximum-sum-bst-in-binary-tree) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/TARAK0506/LEETCODE/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [2454-next-greater-element-iv](https://github.com/TARAK0506/LEETCODE/tree/master/2454-next-greater-element-iv) |
 | [2476-closest-nodes-queries-in-a-binary-search-tree](https://github.com/TARAK0506/LEETCODE/tree/master/2476-closest-nodes-queries-in-a-binary-search-tree) |
 | [2940-find-building-where-alice-and-bob-can-meet](https://github.com/TARAK0506/LEETCODE/tree/master/2940-find-building-where-alice-and-bob-can-meet) |
 | [3479-fruits-into-baskets-iii](https://github.com/TARAK0506/LEETCODE/tree/master/3479-fruits-into-baskets-iii) |
@@ -172,6 +173,7 @@ A collection of LeetCode solutions to help you prepare for coding interviews, st
 | [2104-sum-of-subarray-ranges](https://github.com/TARAK0506/LEETCODE/tree/master/2104-sum-of-subarray-ranges) |
 | [2420-find-all-good-indices](https://github.com/TARAK0506/LEETCODE/tree/master/2420-find-all-good-indices) |
 | [2438-range-product-queries-of-powers](https://github.com/TARAK0506/LEETCODE/tree/master/2438-range-product-queries-of-powers) |
+| [2454-next-greater-element-iv](https://github.com/TARAK0506/LEETCODE/tree/master/2454-next-greater-element-iv) |
 | [2476-closest-nodes-queries-in-a-binary-search-tree](https://github.com/TARAK0506/LEETCODE/tree/master/2476-closest-nodes-queries-in-a-binary-search-tree) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/TARAK0506/LEETCODE/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 | [2615-sum-of-distances](https://github.com/TARAK0506/LEETCODE/tree/master/2615-sum-of-distances) |
@@ -249,6 +251,7 @@ A collection of LeetCode solutions to help you prepare for coding interviews, st
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/TARAK0506/LEETCODE/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/TARAK0506/LEETCODE/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [2104-sum-of-subarray-ranges](https://github.com/TARAK0506/LEETCODE/tree/master/2104-sum-of-subarray-ranges) |
+| [2454-next-greater-element-iv](https://github.com/TARAK0506/LEETCODE/tree/master/2454-next-greater-element-iv) |
 | [2940-find-building-where-alice-and-bob-can-meet](https://github.com/TARAK0506/LEETCODE/tree/master/2940-find-building-where-alice-and-bob-can-meet) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/TARAK0506/LEETCODE/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Binary Indexed Tree
@@ -261,6 +264,7 @@ A collection of LeetCode solutions to help you prepare for coding interviews, st
 | [0023-merge-k-sorted-lists](https://github.com/TARAK0506/LEETCODE/tree/master/0023-merge-k-sorted-lists) |
 | [1834-single-threaded-cpu](https://github.com/TARAK0506/LEETCODE/tree/master/1834-single-threaded-cpu) |
 | [1882-process-tasks-using-servers](https://github.com/TARAK0506/LEETCODE/tree/master/1882-process-tasks-using-servers) |
+| [2454-next-greater-element-iv](https://github.com/TARAK0506/LEETCODE/tree/master/2454-next-greater-element-iv) |
 | [2940-find-building-where-alice-and-bob-can-meet](https://github.com/TARAK0506/LEETCODE/tree/master/2940-find-building-where-alice-and-bob-can-meet) |
 ## Monotonic Stack
 |  |
@@ -270,6 +274,7 @@ A collection of LeetCode solutions to help you prepare for coding interviews, st
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/TARAK0506/LEETCODE/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/TARAK0506/LEETCODE/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [2104-sum-of-subarray-ranges](https://github.com/TARAK0506/LEETCODE/tree/master/2104-sum-of-subarray-ranges) |
+| [2454-next-greater-element-iv](https://github.com/TARAK0506/LEETCODE/tree/master/2454-next-greater-element-iv) |
 | [2940-find-building-where-alice-and-bob-can-meet](https://github.com/TARAK0506/LEETCODE/tree/master/2940-find-building-where-alice-and-bob-can-meet) |
 ## Divide and Conquer
 |  |
@@ -362,6 +367,7 @@ A collection of LeetCode solutions to help you prepare for coding interviews, st
 |  |
 | ------- |
 | [1834-single-threaded-cpu](https://github.com/TARAK0506/LEETCODE/tree/master/1834-single-threaded-cpu) |
+| [2454-next-greater-element-iv](https://github.com/TARAK0506/LEETCODE/tree/master/2454-next-greater-element-iv) |
 | [2708-maximum-strength-of-a-group](https://github.com/TARAK0506/LEETCODE/tree/master/2708-maximum-strength-of-a-group) |
 | [3319-k-th-largest-perfect-subtree-size-in-binary-tree](https://github.com/TARAK0506/LEETCODE/tree/master/3319-k-th-largest-perfect-subtree-size-in-binary-tree) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/TARAK0506/LEETCODE/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
