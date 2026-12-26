@@ -6,23 +6,23 @@ public:
     vector<int> secondGreaterElement(vector<int>& nums) {
         n = nums.size();
         sge.assign(n, -1);
-        stack<int> s1, s2;
+        deque<int> dq1, dq2;
         deque<int> dq;
         for (int i = 0; i < n; i++) {
             int curr = nums[i];
-            while (!s2.empty() && nums[s2.top()] < curr) {
-                sge[s2.top()] = curr;
-                s2.pop();
+            while (!dq2.empty() && nums[dq2.back()] < curr) {
+                sge[dq2.back()] = curr;
+                dq2.pop_back();
             }
-            while (!s1.empty() && nums[s1.top()] < curr) {
-                dq.push_back(s1.top());
-                s1.pop();
+            while (!dq1.empty() && nums[dq1.back()] < curr) {
+                dq.push_back(dq1.back());
+                dq1.pop_back();
             }
             while (!dq.empty()) {
-                s2.push(dq.back());
+                dq2.push_back(dq.back());
                 dq.pop_back();
             }
-            s1.push(i);
+            dq1.push_back(i);
         }
         return sge;
     }
