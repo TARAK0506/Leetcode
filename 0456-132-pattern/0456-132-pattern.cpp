@@ -4,7 +4,7 @@ public:
         int n = nums.size(), secondMax = INT_MIN;
         stack<int> st;
         for (int i = n - 1; i >= 0; i--) {
-            if (nums[i] < secondMax)
+            if (secondMax != INT_MIN && nums[i] < secondMax)
                 return true;
             while (!st.empty() && nums[st.top()] < nums[i]) {
                 secondMax = nums[st.top()];
