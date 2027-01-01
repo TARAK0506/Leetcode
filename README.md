@@ -61,6 +61,7 @@ A collection of LeetCode solutions to help you prepare for coding interviews, st
 | [0437-path-sum-iii](https://github.com/TARAK0506/LEETCODE/tree/master/0437-path-sum-iii) |
 | [0449-serialize-and-deserialize-bst](https://github.com/TARAK0506/LEETCODE/tree/master/0449-serialize-and-deserialize-bst) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/TARAK0506/LEETCODE/tree/master/0530-minimum-absolute-difference-in-bst) |
+| [0547-number-of-provinces](https://github.com/TARAK0506/LEETCODE/tree/master/0547-number-of-provinces) |
 | [0606-construct-string-from-binary-tree](https://github.com/TARAK0506/LEETCODE/tree/master/0606-construct-string-from-binary-tree) |
 | [0623-add-one-row-to-tree](https://github.com/TARAK0506/LEETCODE/tree/master/0623-add-one-row-to-tree) |
 | [0669-trim-a-binary-search-tree](https://github.com/TARAK0506/LEETCODE/tree/master/0669-trim-a-binary-search-tree) |
@@ -234,6 +235,7 @@ A collection of LeetCode solutions to help you prepare for coding interviews, st
 | [0112-path-sum](https://github.com/TARAK0506/LEETCODE/tree/master/0112-path-sum) |
 | [0449-serialize-and-deserialize-bst](https://github.com/TARAK0506/LEETCODE/tree/master/0449-serialize-and-deserialize-bst) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/TARAK0506/LEETCODE/tree/master/0530-minimum-absolute-difference-in-bst) |
+| [0547-number-of-provinces](https://github.com/TARAK0506/LEETCODE/tree/master/0547-number-of-provinces) |
 | [0623-add-one-row-to-tree](https://github.com/TARAK0506/LEETCODE/tree/master/0623-add-one-row-to-tree) |
 | [0690-employee-importance](https://github.com/TARAK0506/LEETCODE/tree/master/0690-employee-importance) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/TARAK0506/LEETCODE/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
@@ -536,4 +538,12 @@ A collection of LeetCode solutions to help you prepare for coding interviews, st
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/TARAK0506/LEETCODE/tree/master/0278-first-bad-version) |
+## Union-Find
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/TARAK0506/LEETCODE/tree/master/0547-number-of-provinces) |
+## Graph Theory
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/TARAK0506/LEETCODE/tree/master/0547-number-of-provinces) |
 <!---LeetCode Topics End-->
